@@ -1,0 +1,2 @@
+# LLM Integration Dependencies
+aiohttp>=3.8.0
